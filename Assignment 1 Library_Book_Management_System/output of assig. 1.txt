@@ -1,0 +1,64 @@
+  [!] Book ID 105 already exists. Ignored.
+
+--- All books (Inorder = sorted by Book ID) ---
+ID    Title                           Dept        Copies
+101   Artificial Intelligence         AI          5
+102   Operating Systems               CSE         0
+104   Machine Learning                AI          2
+105   Data Structures in C++          CSE         4
+108   Signals and Systems             ECE         0
+110   Digital Electronics             ECE         3
+112   Engineering Mathematics         MATH        6
+
+--- Preorder traversal ---
+ID    Title                           Dept        Copies
+105   Data Structures in C++          CSE         4
+102   Operating Systems               CSE         0
+101   Artificial Intelligence         AI          5
+104   Machine Learning                AI          2
+110   Digital Electronics             ECE         3
+108   Signals and Systems             ECE         0
+112   Engineering Mathematics         MATH        6
+
+--- Postorder traversal ---
+ID    Title                           Dept        Copies
+101   Artificial Intelligence         AI          5
+104   Machine Learning                AI          2
+102   Operating Systems               CSE         0
+108   Signals and Systems             ECE         0
+112   Engineering Mathematics         MATH        6
+110   Digital Electronics             ECE         3
+105   Data Structures in C++          CSE         4
+
+=== Search by Book ID (BST search) ===
+Found ID 104: Machine Learning [AI]
+Book ID 999 not found.
+
+=== Search by Title (linear scan of inorder list) ===
+Found "Machine Learning" with ID 104
+
+=== Delete book 102 and 110 ===
+Delete 102: done
+Delete 110: done
+Delete 777: not found
+
+--- Books sorted by Title ---
+ID    Title                           Dept        Copies
+101   Artificial Intelligence         AI          5
+105   Data Structures in C++          CSE         4
+112   Engineering Mathematics         MATH        6
+104   Machine Learning                AI          2
+108   Signals and Systems             ECE         0
+
+--- Report: available books (copies > 0) ---
+ID    Title                           Dept        Copies
+101   Artificial Intelligence         AI          5
+105   Data Structures in C++          CSE         4
+112   Engineering Mathematics         MATH        6
+104   Machine Learning                AI          2
+
+=== Department-wise organisation ===
+AI (2 books): Artificial Intelligence, Machine Learning
+CSE (1 books): Data Structures in C++
+ECE (1 books): Signals and Systems
+MATH (1 books): Engineering Mathematics
