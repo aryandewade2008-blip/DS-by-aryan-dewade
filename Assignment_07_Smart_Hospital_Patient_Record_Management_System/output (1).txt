@@ -1,0 +1,55 @@
+=== Registering patients (table size = 7, hash = ID % 7) ===
+Registered patient 101 (Ravi Kumar)
+  [collision] ID 108 hashes to bucket 3 (already occupied) -> chained
+Registered patient 108 (Sita Devi)
+  [collision] ID 115 hashes to bucket 3 (already occupied) -> chained
+Registered patient 115 (Arjun Rao)
+Registered patient 102 (Fatima Khan)
+Registered patient 110 (John Mathew)
+Patient ID 101 already registered.
+
+=== All patient records (linked list traversal) ===
+ID      Name        Age   Disease
+101     Ravi Kumar  45    Diabetes
+108     Sita Devi   60    Hypertension
+115     Arjun Rao   33    Fracture
+102     Fatima Khan 28    Fever
+110     John Mathew 52    Asthma
+Total patients admitted: 5
+
+=== Hash table structure ===
+  bucket 0: empty
+  bucket 1: empty
+  bucket 2: empty
+  bucket 3: [115] -> [108] -> [101]
+  bucket 4: [102]
+  bucket 5: [110]
+  bucket 6: empty
+
+=== Quick retrieval using hash table ===
+Found 115: Arjun Rao, 33 yrs, Fracture  (1 step(s) in chain)
+Found 102: Fatima Khan, 28 yrs, Fever  (1 step(s) in chain)
+Patient 999 not found (1 step(s))
+
+=== Update ===
+Updated patient 108 -> age 61, Hypertension + Diabetes
+Update failed: patient 555 not found.
+
+=== Discharge patients 108 and 777 ===
+Discharged patient 108
+Discharge failed: patient 777 not found.
+
+=== Records after discharge ===
+ID      Name        Age   Disease
+101     Ravi Kumar  45    Diabetes
+115     Arjun Rao   33    Fracture
+102     Fatima Khan 28    Fever
+110     John Mathew 52    Asthma
+Total patients admitted: 4
+  bucket 0: empty
+  bucket 1: empty
+  bucket 2: empty
+  bucket 3: [115] -> [101]
+  bucket 4: [102]
+  bucket 5: [110]
+  bucket 6: empty
