@@ -1,0 +1,49 @@
+=== Airline Route and Flight Management System ===
+
+Adjacency list:
+  Pune              : Mumbai(1) Bengaluru(2)
+  Mumbai            : Pune(1) Delhi(3) Hyderabad(2) Kolkata(6)
+  Delhi             : Mumbai(3) Kolkata(3) Hyderabad(4)
+  Bengaluru         : Pune(2) Chennai(1) Hyderabad(2)
+  Chennai           : Bengaluru(1) Kolkata(4) Hyderabad(3)
+  Kolkata           : Delhi(3) Chennai(4) Mumbai(6)
+  Hyderabad         : Mumbai(2) Delhi(4) Bengaluru(2) Chennai(3)
+
+=== Graph traversal from Pune ===
+BFS: Pune Mumbai Bengaluru Delhi Hyderabad Kolkata Chennai 
+DFS: Pune Mumbai Delhi Kolkata Chennai Bengaluru Hyderabad 
+
+=== Shortest path (Dijkstra's algorithm - Greedy) ===
+Shortest route Pune to Kolkata: Pune -> Mumbai -> Kolkata
+  Total cost = 7 hours
+Shortest route Bengaluru to Delhi: Bengaluru -> Hyderabad -> Delhi
+  Total cost = 6 hours
+
+Shortest distance from Pune to every airport:
+  Pune              0 hours
+  Mumbai            1 hours
+  Delhi             4 hours
+  Bengaluru         2 hours
+  Chennai           3 hours
+  Kolkata           7 hours
+  Hyderabad         3 hours
+
+=== Minimum-cost network ===
+Kruskal's algorithm (edges sorted by Divide & Conquer merge sort):
+  Pune - Mumbai (1)
+  Bengaluru - Chennai (1)
+  Pune - Bengaluru (2)
+  Mumbai - Hyderabad (2)
+  Mumbai - Delhi (3)
+  Delhi - Kolkata (3)
+  Edges selected: 6, total cost = 12 hours
+Prim's algorithm (starting from Pune):
+  Pune - Mumbai (1)
+  Pune - Bengaluru (2)
+  Bengaluru - Chennai (1)
+  Mumbai - Hyderabad (2)
+  Mumbai - Delhi (3)
+  Delhi - Kolkata (3)
+  Edges selected: 6, total cost = 12 hours
+
+Both algorithms give the same minimum cost: YES (12 vs 12)
