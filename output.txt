@@ -1,0 +1,30 @@
+=== Customers arrive ===
+Issued token T-001 to Ramesh [Regular] -> regular line
+Issued token T-002 to Sunita [Regular] -> regular line
+Issued token T-003 to Mr. Joshi [Senior Citizen] -> priority line
+Issued token T-004 to Karan [Regular] -> regular line
+Issued token T-005 to Meena [Differently-abled] -> priority line
+Issued token T-006 to Faisal [Regular] -> regular line
+
+=== Counters start serving ===
+Counter 1 serving T-003 Mr. Joshi [Senior Citizen]
+Counter 2 serving T-005 Meena [Differently-abled]
+Counter 1 serving T-001 Ramesh [Regular]
+
+=== New arrivals while others wait ===
+Issued token T-007 to Mrs. Deshpande [Senior Citizen] -> priority line
+Issued token T-008 to Nikhil [Regular] -> regular line
+
+=== Serving continues ===
+Counter 1 serving T-007 Mrs. Deshpande [Senior Citizen]
+Counter 2 serving T-002 Sunita [Regular]
+Counter 1 serving T-004 Karan [Regular]
+Counter 2 serving T-006 Faisal [Regular]
+Counter 1 serving T-008 Nikhil [Regular]
+Counter 2: no customers waiting
+
+=== Recently served customers (Stack, latest first, last 4) ===
+  T-008 Nikhil (Regular)
+  T-006 Faisal (Regular)
+  T-004 Karan (Regular)
+  T-002 Sunita (Regular)
