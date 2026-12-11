@@ -1,0 +1,58 @@
+=== Stocking warehouse (BST on Product ID) ===
+Stored 500 Cement Bag
+Stored 250 Steel Rod
+Stored 750 Paint Can
+Stored 120 Bricks
+Stored 300 Pipes
+Stored 600 Tiles
+Stored 900 Wires
+
+--- Inorder report (sorted by Product ID) ---
+    120  Bricks         qty 5000
+    250  Steel Rod      qty 40
+    300  Pipes          qty 8
+    500  Cement Bag     qty 300
+    600  Tiles          qty 220
+    750  Paint Can      qty 15
+    900  Wires          qty 3
+
+--- Preorder report ---
+    500  Cement Bag     qty 300
+    250  Steel Rod      qty 40
+    120  Bricks         qty 5000
+    300  Pipes          qty 8
+    750  Paint Can      qty 15
+    600  Tiles          qty 220
+    900  Wires          qty 3
+
+--- Postorder report ---
+    120  Bricks         qty 5000
+    300  Pipes          qty 8
+    250  Steel Rod      qty 40
+    600  Tiles          qty 220
+    900  Wires          qty 3
+    750  Paint Can      qty 15
+    500  Cement Bag     qty 300
+
+--- Level-order report ---
+    500  Cement Bag     qty 300
+    250  Steel Rod      qty 40
+    750  Paint Can      qty 15
+    120  Bricks         qty 5000
+    300  Pipes          qty 8
+    600  Tiles          qty 220
+    900  Wires          qty 3
+
+=== Product lookup ===
+ID 300 : Pipes, qty 8
+ID 111 : not found
+
+=== Urgent restocking requests (Binary Heap) ===
+Request raised for Pipes (qty 8 < 20)
+Request raised for Paint Can (qty 15 < 20)
+Request raised for Wires (qty 3 < 20)
+
+Processing most urgent first:
+  Restock Wires (ID 900), urgency 17
+  Restock Pipes (ID 300), urgency 12
+  Restock Paint Can (ID 750), urgency 5
