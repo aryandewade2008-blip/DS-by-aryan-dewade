@@ -1,0 +1,44 @@
+Duplicate roll 12 added? no (rejected)
+
+--- Records after adding ---
+Roll  Name          Program     Marks
+31    Rohan         B.Tech AI   78.5
+12    Anjali        B.Tech AI   91
+45    Kunal         B.Tech CSE  66
+7     Sneha         B.Tech AI   85.25
+23    Bhavesh       B.Tech CSE  72
+
+Update roll 45 -> marks 74.5 : done
+Delete roll 23 : done
+
+--- Records after update and delete ---
+Roll  Name          Program     Marks
+31    Rohan         B.Tech AI   78.5
+12    Anjali        B.Tech AI   91
+45    Kunal         B.Tech CSE  74.5
+7     Sneha         B.Tech AI   85.25
+
+Linear search roll 31 : Rohan (B.Tech AI), marks 78.5
+
+--- Sorted by Roll Number (Bubble Sort) ---
+Roll  Name          Program     Marks
+7     Sneha         B.Tech AI   85.25
+12    Anjali        B.Tech AI   91
+31    Rohan         B.Tech AI   78.5
+45    Kunal         B.Tech CSE  74.5
+Binary search roll 45 : Kunal
+Binary search roll 99 : not found
+
+--- Sorted by Name (Selection Sort) ---
+Roll  Name          Program     Marks
+12    Anjali        B.Tech AI   91
+45    Kunal         B.Tech CSE  74.5
+31    Rohan         B.Tech AI   78.5
+7     Sneha         B.Tech AI   85.25
+
+--- MERIT LIST ---
+Rank  Roll  Name          Marks
+1     12    Anjali        91
+2     7     Sneha         85.25
+3     31    Rohan         78.5
+4     45    Kunal         74.5
