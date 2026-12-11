@@ -1,5 +1,5 @@
 === Customers arrive ===
-Issued token T-001 to Ramesh [Regular] -> regular line
+Issued token T-001 to R/amesh [Regular] -> regular line
 Issued token T-002 to Sunita [Regular] -> regular line
 Issued token T-003 to Mr. Joshi [Senior Citizen] -> priority line
 Issued token T-004 to Karan [Regular] -> regular line
