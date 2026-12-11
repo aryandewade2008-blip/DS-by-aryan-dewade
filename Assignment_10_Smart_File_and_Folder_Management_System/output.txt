@@ -1,0 +1,65 @@
+=== Create folders and files ===
+mkdir Documents in root : ok
+mkdir Pictures in root : ok
+mkdir Projects in root : ok
+mkdir CppLab in Projects : ok
+create file resume.docx in Documents : ok
+create file notes.txt in Documents : ok
+create file photo1.jpg in Pictures : ok
+create file logo.png in Pictures : ok
+create file main.cpp in CppLab : ok
+create file tree.cpp in CppLab : ok
+create file notes.txt in Documents : failed
+
+=== Directory structure (Preorder display) ===
+root/
+   |- Documents/
+      |- resume.docx
+      |- notes.txt
+   |- Pictures/
+      |- photo1.jpg
+      |- logo.png
+   |- Projects/
+      |- CppLab/
+         |- main.cpp
+         |- tree.cpp
+
+=== Level-order display of directory tree ===
+  root  
+  Documents  Pictures  Projects  
+  resume.docx  notes.txt  photo1.jpg  logo.png  CppLab  
+  main.cpp  tree.cpp  
+
+=== Postorder display of directory tree ===
+  resume.docx notes.txt Documents photo1.jpg logo.png Pictures main.cpp tree.cpp CppLab Projects root 
+
+=== Search ===
+tree.cpp : found at root/Projects/CppLab/tree.cpp
+CppLab : found at root/Projects/CppLab
+missing.txt : not found
+BST file record search 'logo.png' : 310 KB
+
+=== BST traversals of file records ===
+Preorder  : resume.docx notes.txt logo.png main.cpp photo1.jpg tree.cpp 
+Inorder   : logo.png main.cpp notes.txt photo1.jpg resume.docx tree.cpp 
+Postorder : main.cpp logo.png photo1.jpg notes.txt tree.cpp resume.docx 
+Level-order: resume.docx notes.txt tree.cpp logo.png photo1.jpg main.cpp 
+
+=== Delete file 'notes.txt' and folder 'Pictures' ===
+delete notes.txt : ok
+delete Pictures  : ok
+root/
+   |- Documents/
+      |- resume.docx
+   |- Projects/
+      |- CppLab/
+         |- main.cpp
+         |- tree.cpp
+BST inorder now : main.cpp resume.docx tree.cpp 
+
+=== Task scheduling with Binary Heap (highest priority first) ===
+Running: Antivirus scan (priority 5)
+Running: System update (priority 4)
+Running: Backup documents (priority 3)
+Running: Open recent file (priority 2)
+Running: Clean temp files (priority 1)
