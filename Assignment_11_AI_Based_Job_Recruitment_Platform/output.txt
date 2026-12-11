@@ -1,0 +1,75 @@
+=== Add candidates ===
+Add 50 Aditi : ok
+Add 30 Rohit : ok
+Add 70 Sanya : ok
+Add 20 Vivek : ok
+Add 40 Pooja : ok
+Add 60 Yash : ok
+Add 80 Neelam : ok
+Add 50 again : duplicate rejected
+
+--- Inorder report (sorted by Candidate ID) ---
+ID    Name        Role            Skill   Interview  Score
+20    Vivek       Backend Dev     60.0    70.0       64.0
+30    Rohit       Data Analyst    75.0    90.0       81.0
+40    Pooja       Data Analyst    81.0    78.0       79.8
+50    Aditi       ML Engineer     88.0    82.0       85.6
+60    Yash        Backend Dev     70.0    65.0       68.0
+70    Sanya       ML Engineer     92.0    85.0       89.2
+80    Neelam      ML Engineer     95.0    91.0       93.4
+
+--- Preorder report ---
+ID    Name        Role            Skill   Interview  Score
+50    Aditi       ML Engineer     88.0    82.0       85.6
+30    Rohit       Data Analyst    75.0    90.0       81.0
+20    Vivek       Backend Dev     60.0    70.0       64.0
+40    Pooja       Data Analyst    81.0    78.0       79.8
+70    Sanya       ML Engineer     92.0    85.0       89.2
+60    Yash        Backend Dev     70.0    65.0       68.0
+80    Neelam      ML Engineer     95.0    91.0       93.4
+
+--- Postorder report ---
+ID    Name        Role            Skill   Interview  Score
+20    Vivek       Backend Dev     60.0    70.0       64.0
+40    Pooja       Data Analyst    81.0    78.0       79.8
+30    Rohit       Data Analyst    75.0    90.0       81.0
+60    Yash        Backend Dev     70.0    65.0       68.0
+80    Neelam      ML Engineer     95.0    91.0       93.4
+70    Sanya       ML Engineer     92.0    85.0       89.2
+50    Aditi       ML Engineer     88.0    82.0       85.6
+
+--- Level-order report ---
+ID    Name        Role            Skill   Interview  Score
+50    Aditi       ML Engineer     88.0    82.0       85.6
+30    Rohit       Data Analyst    75.0    90.0       81.0
+70    Sanya       ML Engineer     92.0    85.0       89.2
+20    Vivek       Backend Dev     60.0    70.0       64.0
+40    Pooja       Data Analyst    81.0    78.0       79.8
+60    Yash        Backend Dev     70.0    65.0       68.0
+80    Neelam      ML Engineer     95.0    91.0       93.4
+
+=== Search ===
+ID 60 : Yash (Backend Dev)
+ID 99 : not found
+
+=== Update and remove ===
+Update 20 (skill 72, interview 80): done
+Remove 30: done
+Remove 55: not found
+
+--- Inorder report after changes ---
+ID    Name        Role            Skill   Interview  Score
+20    Vivek       Backend Dev     72.0    80.0       75.2
+40    Pooja       Data Analyst    81.0    78.0       79.8
+50    Aditi       ML Engineer     88.0    82.0       85.6
+60    Yash        Backend Dev     70.0    65.0       68.0
+70    Sanya       ML Engineer     92.0    85.0       89.2
+80    Neelam      ML Engineer     95.0    91.0       93.4
+
+=== Ranking with Binary Heap (score = 0.6*skill + 0.4*interview) ===
+Rank 1: Neelam (ML Engineer) score 93.4
+Rank 2: Sanya (ML Engineer) score 89.2
+Rank 3: Aditi (ML Engineer) score 85.6
+Rank 4: Pooja (Data Analyst) score 79.8
+Rank 5: Vivek (Backend Dev) score 75.2
+Rank 6: Yash (Backend Dev) score 68.0
