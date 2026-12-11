@@ -1,0 +1,57 @@
+Duplicate ID 101 added? no (rejected)
+
+--- Inventory after adding products ---
+ID    Name        Category    Price    Qty   Expiry
+203   Milk        Dairy       56.00    40    2026-12-20
+101   Rice        Grains      72.50    120   2027-08-15
+150   Butter      Dairy       285.00   15    2027-01-10
+310   Apple       Fruits      180.00   60    2026-12-18
+122   Biscuit     Snacks      30.00    200   2027-03-01
+275   Yogurt      Dairy       45.00    8     2026-12-14
+
+Update ID 150 -> price 299.00, qty 25 : done
+Delete ID 122 : done
+
+--- Inventory after update and delete ---
+ID    Name        Category    Price    Qty   Expiry
+203   Milk        Dairy       56.00    40    2026-12-20
+101   Rice        Grains      72.50    120   2027-08-15
+150   Butter      Dairy       299.00   25    2027-01-10
+310   Apple       Fruits      180.00   60    2026-12-18
+275   Yogurt      Dairy       45.00    8     2026-12-14
+
+Linear search by name 'Apple' : ID 310, Rs.180.00, qty 60
+
+--- Sorted by Product ID (Insertion Sort) ---
+ID    Name        Category    Price    Qty   Expiry
+101   Rice        Grains      72.50    120   2027-08-15
+150   Butter      Dairy       299.00   25    2027-01-10
+203   Milk        Dairy       56.00    40    2026-12-20
+275   Yogurt      Dairy       45.00    8     2026-12-14
+310   Apple       Fruits      180.00   60    2026-12-18
+Binary search ID 275 : Yogurt
+Binary search ID 999 : not found
+
+--- Sorted by Price (Bubble Sort) ---
+ID    Name        Category    Price    Qty   Expiry
+275   Yogurt      Dairy       45.00    8     2026-12-14
+203   Milk        Dairy       56.00    40    2026-12-20
+101   Rice        Grains      72.50    120   2027-08-15
+310   Apple       Fruits      180.00   60    2026-12-18
+150   Butter      Dairy       299.00   25    2027-01-10
+
+--- Sorted by Quantity (Selection Sort) ---
+ID    Name        Category    Price    Qty   Expiry
+275   Yogurt      Dairy       45.00    8     2026-12-14
+150   Butter      Dairy       299.00   25    2027-01-10
+203   Milk        Dairy       56.00    40    2026-12-20
+310   Apple       Fruits      180.00   60    2026-12-18
+101   Rice        Grains      72.50    120   2027-08-15
+
+--- Sorted by Expiry Date (Insertion Sort) - sell earliest first ---
+ID    Name        Category    Price    Qty   Expiry
+275   Yogurt      Dairy       45.00    8     2026-12-14
+310   Apple       Fruits      180.00   60    2026-12-18
+203   Milk        Dairy       56.00    40    2026-12-20
+150   Butter      Dairy       299.00   25    2027-01-10
+101   Rice        Grains      72.50    120   2027-08-15
