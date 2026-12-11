@@ -1,0 +1,49 @@
+=== Courier Delivery Route Optimization System ===
+
+Adjacency list:
+  Main Warehouse    : Hub North(10) Hub South(6)
+  Hub North         : Main Warehouse(10) Delivery Ctr A(8) Delivery Ctr B(5)
+  Hub South         : Main Warehouse(6) Delivery Ctr B(9) Delivery Ctr C(7)
+  Delivery Ctr A    : Hub North(8) Delivery Ctr B(4)
+  Delivery Ctr B    : Hub North(5) Hub South(9) Delivery Ctr A(4) Delivery Ctr D(6) Delivery Ctr C(2)
+  Delivery Ctr C    : Hub South(7) Delivery Ctr D(3) Delivery Ctr B(2)
+  Delivery Ctr D    : Delivery Ctr B(6) Delivery Ctr C(3)
+
+=== Graph traversal from Main Warehouse ===
+BFS: Main Warehouse Hub North Hub South Delivery Ctr A Delivery Ctr B Delivery Ctr C Delivery Ctr D 
+DFS: Main Warehouse Hub North Delivery Ctr A Delivery Ctr B Hub South Delivery Ctr C Delivery Ctr D 
+
+=== Shortest path (Dijkstra's algorithm - Greedy) ===
+Shortest route Main Warehouse to Delivery Ctr D: Main Warehouse -> Hub South -> Delivery Ctr C -> Delivery Ctr D
+  Total cost = 16 km
+Shortest route Delivery Ctr A to Delivery Ctr C: Delivery Ctr A -> Delivery Ctr B -> Delivery Ctr C
+  Total cost = 6 km
+
+Shortest distance from Main Warehouse to every location:
+  Main Warehouse    0 km
+  Hub North         10 km
+  Hub South         6 km
+  Delivery Ctr A    18 km
+  Delivery Ctr B    15 km
+  Delivery Ctr C    13 km
+  Delivery Ctr D    16 km
+
+=== Minimum-cost network ===
+Kruskal's algorithm (edges sorted by Divide & Conquer merge sort):
+  Delivery Ctr B - Delivery Ctr C (2)
+  Delivery Ctr C - Delivery Ctr D (3)
+  Delivery Ctr A - Delivery Ctr B (4)
+  Hub North - Delivery Ctr B (5)
+  Main Warehouse - Hub South (6)
+  Hub South - Delivery Ctr C (7)
+  Edges selected: 6, total cost = 27 km
+Prim's algorithm (starting from Main Warehouse):
+  Main Warehouse - Hub South (6)
+  Hub South - Delivery Ctr C (7)
+  Delivery Ctr C - Delivery Ctr B (2)
+  Delivery Ctr C - Delivery Ctr D (3)
+  Delivery Ctr B - Delivery Ctr A (4)
+  Delivery Ctr B - Hub North (5)
+  Edges selected: 6, total cost = 27 km
+
+Both algorithms give the same minimum cost: YES (27 vs 27)
