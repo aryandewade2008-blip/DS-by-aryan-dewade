@@ -1,0 +1,59 @@
+=== Registrations (table size 5, hash = Roll % 5) ===
+Registered Aarav (Roll 2301)
+  [collision] Roll 2306 -> bucket 1 already used, chaining
+Registered Diya (Roll 2306)
+Registered Kabir (Roll 2312)
+  [collision] Roll 2311 -> bucket 1 already used, chaining
+Registered Ishita (Roll 2311)
+Registered Manav (Roll 2304)
+Roll 2301 already registered.
+
+=== Course enrollment ===
+Aarav enrolled in Data Structures
+Aarav enrolled in Machine Learning
+Diya enrolled in Data Structures
+Kabir enrolled in Operating Systems
+Ishita enrolled in Signals
+Aarav is already enrolled in Data Structures.
+Enroll failed: roll 9999 not found.
+
+=== Update student ===
+Updated roll 2312 -> Kabir Sharma, AI
+
+=== Withdraw from course ===
+Aarav withdrew from Machine Learning
+Diya is not enrolled in Maths.
+
+=== Student records ===
+Roll    Name          Branch    Courses
+2301    Aarav         AI        Data Structures
+2306    Diya          AI        Data Structures
+2312    Kabir Sharma  AI        Operating Systems
+2311    Ishita        ECE       Signals
+2304    Manav         CSE       -
+Total students: 5
+
+=== Hash table (chaining) ===
+  bucket 0: empty
+  bucket 1: [2311] -> [2306] -> [2301]
+  bucket 2: [2312]
+  bucket 3: empty
+  bucket 4: [2304]
+
+=== Quick retrieval by Roll Number ===
+Roll 2311 -> Ishita, ECE (1 step(s) in chain)
+
+=== Remove student record 2306 ===
+Removed student record 2306
+Remove failed: roll 1234 not found.
+Roll    Name          Branch    Courses
+2301    Aarav         AI        Data Structures
+2312    Kabir Sharma  AI        Operating Systems
+2311    Ishita        ECE       Signals
+2304    Manav         CSE       -
+Total students: 4
+  bucket 0: empty
+  bucket 1: [2311] -> [2301]
+  bucket 2: [2312]
+  bucket 3: empty
+  bucket 4: [2304]
