@@ -1,0 +1,53 @@
+=== Smart City Road Navigation & Connectivity System ===
+
+Adjacency list:
+  Central Station   : Airport(12) City Hospital(4) Old Market(7)
+  Airport           : Central Station(12) Tech Park(9) Lake Garden(15)
+  City Hospital     : Central Station(4) University(5) Old Market(3)
+  University        : City Hospital(5) Tech Park(6) Stadium(8)
+  Tech Park         : Airport(9) University(6) Stadium(5)
+  Old Market        : Central Station(7) City Hospital(3) Lake Garden(6)
+  Stadium           : University(8) Tech Park(5) Lake Garden(4)
+  Lake Garden       : Old Market(6) Stadium(4) Airport(15)
+
+=== Graph traversal from Central Station ===
+BFS: Central Station Airport City Hospital Old Market Tech Park Lake Garden University Stadium 
+DFS: Central Station Airport Tech Park University City Hospital Old Market Lake Garden Stadium 
+
+=== Shortest path (Dijkstra's algorithm - Greedy) ===
+Shortest route Central Station to Tech Park: Central Station -> City Hospital -> University -> Tech Park
+  Total cost = 15 km
+Shortest route City Hospital to Lake Garden: City Hospital -> Old Market -> Lake Garden
+  Total cost = 9 km
+
+Shortest distance from Central Station to every location:
+  Central Station   0 km
+  Airport           12 km
+  City Hospital     4 km
+  University        9 km
+  Tech Park         15 km
+  Old Market        7 km
+  Stadium           17 km
+  Lake Garden       13 km
+
+=== Minimum-cost network ===
+Kruskal's algorithm (edges sorted by Divide & Conquer merge sort):
+  City Hospital - Old Market (3)
+  Central Station - City Hospital (4)
+  Stadium - Lake Garden (4)
+  City Hospital - University (5)
+  Tech Park - Stadium (5)
+  University - Tech Park (6)
+  Airport - Tech Park (9)
+  Edges selected: 7, total cost = 36 km
+Prim's algorithm (starting from Central Station):
+  Central Station - City Hospital (4)
+  City Hospital - Old Market (3)
+  City Hospital - University (5)
+  University - Tech Park (6)
+  Tech Park - Stadium (5)
+  Stadium - Lake Garden (4)
+  Tech Park - Airport (9)
+  Edges selected: 7, total cost = 36 km
+
+Both algorithms give the same minimum cost: YES (36 vs 36)
