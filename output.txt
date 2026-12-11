@@ -1,0 +1,58 @@
+=== Incoming calls ===
+Normal  request #1 (Amit) -> Queue
+Urgent  request #2 (Neha, priority 3) -> Priority Queue
+Normal  request #3 (Raj) -> Queue
+Urgent  request #4 (Priya, priority 5) -> Priority Queue
+Normal  request #5 (Sameer) -> Queue
+Urgent  request #6 (Tina, priority 3) -> Priority Queue
+
+=== Processing (urgent first by priority, then normal in arrival order) ===
+Resolved #4 [URGENT p5] Priya - Account hacked
+Resolved #2 [URGENT p3] Neha - Internet down - business
+Resolved #6 [URGENT p3] Tina - Service outage in area
+Resolved #1 [NORMAL] Amit - Billing question
+Resolved #3 [NORMAL] Raj - Change address
+Resolved #5 [NORMAL] Sameer - Plan upgrade
+
+=== Recently resolved (Stack - latest first, top 3) ===
+  #5 Sameer - Plan upgrade
+  #3 Raj - Change address
+  #1 Amit - Billing question
+
+=== Undo: reopen the latest resolved request ===
+Reopened #5 (Sameer)
+
+=== IVR simulation 1 (keys: 2, 1, 2) ===
+IVR: "Welcome to Smart Support"
+   Press 1 for Billing
+   Press 2 for Technical Support
+   Press 3 for Talk to an agent
+Caller pressed 2
+   IVR: "Technical Support"
+      Press 1 for Internet issue
+      Press 2 for Mobile issue
+   Caller pressed 1
+      IVR: "Internet issue"
+         Press 1 for Restart router
+         Press 2 for Talk to an engineer
+      Caller pressed 2
+         IVR: "Talk to an engineer"
+         -> End of menu: request routed / resolved.
+
+=== IVR simulation 2 (keys: 9, 1, 2) with an invalid key ===
+IVR: "Welcome to Smart Support"
+   Press 1 for Billing
+   Press 2 for Technical Support
+   Press 3 for Talk to an agent
+Caller pressed 9 -> invalid option, repeating menu
+IVR: "Welcome to Smart Support"
+   Press 1 for Billing
+   Press 2 for Technical Support
+   Press 3 for Talk to an agent
+Caller pressed 1
+   IVR: "Billing"
+      Press 1 for Check balance
+      Press 2 for Dispute a charge
+   Caller pressed 2
+      IVR: "Dispute a charge"
+      -> End of menu: request routed / resolved.
