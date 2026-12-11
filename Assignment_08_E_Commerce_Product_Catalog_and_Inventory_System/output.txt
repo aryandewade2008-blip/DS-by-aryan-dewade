@@ -1,0 +1,64 @@
+=== Adding products (table size 11, hash = ID % 11) ===
+Added product 1001 (Laptop)
+  [collision] ID 1012 home slot 0 taken -> placed in slot 1 after 1 probe(s)
+Added product 1012 (Headphones)
+  [collision] ID 1023 home slot 0 taken -> placed in slot 2 after 2 probe(s)
+Added product 1023 (Smartwatch)
+Added product 1005 (Keyboard)
+Added product 1050 (Mouse)
+Product 1001 already exists.
+
+=== Full catalog (linked list) ===
+ID      Product         Price     Stock
+1050    Mouse           699.00    150
+1005    Keyboard        1299.00   60
+1023    Smartwatch      7999.00   35
+1012    Headphones      2499.00   80
+1001    Laptop          55000.00  12
+Total products: 5
+
+=== Hash table (open addressing, linear probing) ===
+  slot 0 : 1001 (Laptop)
+  slot 1 : 1012 (Headphones)
+  slot 2 : 1023 (Smartwatch)
+  slot 3 : -
+  slot 4 : 1005 (Keyboard)
+  slot 5 : 1050 (Mouse)
+  slot 6 : -
+  slot 7 : -
+  slot 8 : -
+  slot 9 : -
+  slot 10: -
+
+=== Fast product lookup ===
+Found 1023: Smartwatch Rs.7999.00 stock 35 (3 probe(s))
+Found 1005: Keyboard Rs.1299.00 stock 60 (1 probe(s))
+Product 9999 not found (4 probe(s))
+
+=== Update product details ===
+Updated product 1012 -> Rs.2199.00, stock 95
+Update failed: product 4040 not found.
+
+=== Remove discontinued product 1012 (uses tombstone) ===
+Removed discontinued product 1012
+Found 1023: Smartwatch Rs.7999.00 stock 35 (3 probe(s))
+Remove failed: product 8888 not found.
+
+=== Catalog and hash table after removal ===
+ID      Product         Price     Stock
+1050    Mouse           699.00    150
+1005    Keyboard        1299.00   60
+1023    Smartwatch      7999.00   35
+1001    Laptop          55000.00  12
+Total products: 4
+  slot 0 : 1001 (Laptop)
+  slot 1 : <deleted>
+  slot 2 : 1023 (Smartwatch)
+  slot 3 : -
+  slot 4 : 1005 (Keyboard)
+  slot 5 : 1050 (Mouse)
+  slot 6 : -
+  slot 7 : -
+  slot 8 : -
+  slot 9 : -
+  slot 10: -
