@@ -1,0 +1,43 @@
+=== Orders received ===
+Order #1 Asha (Paneer Tikka) -> regular queue
+Order #2 Mr. Shah (Thali) -> VIP priority 2
+Order #3 Rahul (Veg Biryani) -> regular queue
+Order #4 Ms. Iyer (Pasta) -> VIP priority 1
+Order #5 Vikas (Dosa) -> regular queue
+Order #6 Mr. Kapoor (Steak) -> VIP priority 3
+
+=== Cancellations ===
+Cancelled order #3 (regular)
+Cancelled order #4 (VIP)
+Cancel order #99: not found
+
+=== Kitchen processing order (VIP first, then regular FIFO) ===
+Preparing VIP(3) order #6 for Mr. Kapoor: Steak
+Preparing VIP(2) order #2 for Mr. Shah: Thali
+Preparing order #1 for Asha: Paneer Tikka
+Preparing order #5 for Vikas: Dosa
+
+=== Recently cancelled orders (Stack, latest first) ===
+  Order #4 (Ms. Iyer, Pasta)
+  Order #3 (Rahul, Veg Biryani)
+
+=== Menu (recursive display) ===
+Main Menu
+   - Starters
+      - Soup
+      - Paneer Tikka
+   - Main Course
+      - Indian
+         - Thali
+         - Veg Biryani
+      - Italian
+         - Pasta
+         - Pizza
+   - Desserts
+      - Ice Cream
+      - Gulab Jamun
+
+=== Menu navigation (recursive search) ===
+Pasta : Main Menu > Main Course > Italian > Pasta
+Gulab Jamun : Main Menu > Desserts > Gulab Jamun
+Sushi : not on the menu
